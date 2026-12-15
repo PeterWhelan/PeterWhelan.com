@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Rake — Peter Whelan</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo">Peter Whelan</a>
+    <button class="nav-hamburger" aria-label="Menu" onclick="this.classList.toggle('open');document.getElementById('navLinks').classList.toggle('open')">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="about.html">About</a></li>
+      <li><a href="services.html">Security Services</a></li>
+      <li><a href="the-rake.html" class="active">The Rake</a></li>
+      <li><a href="whattoknowshow.html">What To Know Show</a></li>
+      <li><a href="mailto:Peter@PeterWhelan.com" class="nav-cta">Get in Touch</a></li>
+    </ul>
+  </div>
+</nav>
+
+<section class="hero hero-short">
+  <div class="container">
+    <div class="hero-content">
+      <h4>The Rake</h4>
+      <h1 id="heroTitle"></h1>
+      <p class="hero-subtitle" id="heroSub" style="font-family:var(--font-serif);font-style:italic;font-size:clamp(1.2rem,1rem+0.6vw,1.5rem)">Sometimes there is #Nothing2Forgive</p>
+      <div class="hero-cta" id="heroCta">
+        <a href="https://www.amazon.com" target="_blank" rel="noopener" class="btn btn-primary btn-arrow">Buy The Rake on Amazon</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== VIDEO ===== -->
+<section class="section">
+  <div class="container">
+    <h4 class="reveal">Watch the Video</h4>
+    <div class="reveal" style="max-width:720px">
+      <div class="video-wrapper" id="rakeVideo" style="cursor:pointer;background:#141413 center/cover no-repeat url('https://i.ytimg.com/vi/LUE1tOPCVFs/hqdefault.jpg')" onclick="loadRakeVideo()" role="button" aria-label="Play The Rake video">
+        <span style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center">
+          <span style="width:72px;height:72px;border-radius:50%;background:rgba(20,20,19,0.75);display:flex;align-items:center;justify-content:center">
+            <span style="border-left:22px solid #faf9f0;border-top:14px solid transparent;border-bottom:14px solid transparent;margin-left:6px"></span>
+          </span>
+        </span>
+      </div>
+    </div>
+  </div>
+</section>
+<script>
+  function loadRakeVideo(){
+    var w = document.getElementById('rakeVideo');
+    w.innerHTML = '<iframe src="https://www.youtube.com/embed/LUE1tOPCVFs?autoplay=1&rel=0" title="The Rake By Peter Whelan" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>';
+    w.style.cursor = 'default';
+    w.onclick = null;
+  }
+</script>
+
+<!-- ===== DEDICATION ===== -->
+<section class="section">
+  <div class="container">
+    <div class="rake-story reveal">
+      <p style="font-style:italic;color:var(--text-muted);margin-bottom:2rem">For my son, Peter Whelan. I named him after my dad.</p>
+      <blockquote>Those things that hurt, instruct. — Benjamin Franklin</blockquote>
+    </div>
+  </div>
+</section>
+
+<!-- ===== THE STORY ===== -->
+<section class="section">
+  <div class="container">
+    <h4 class="reveal">The Story</h4>
+    <div class="rake-story">
+      <p class="reveal">When I was a little boy, there wasn't anyone nearby for me to play with. I grew up in the Irish-Catholic settlement of Brudenell, Ontario, Canada. It was a ghost town before I was born. Less than thirty people lived there.</p>
+
+      <p class="reveal">But I loved to run around all day and explore our huge backyard. My teddy bear would sit in my wagon and watch me. He was blind in one eye, just like my dad. I loved my teddy bear.</p>
+
+      <p class="reveal">Sometimes, I'd run with my arms out, pretending I could fly. Have you ever done that?</p>
+
+      <p class="reveal">One day, a rake had been left lying against my wagon, with the teeth side up. I didn't see it. I stepped on the rake. The handle flipped up and smacked me, really hard, right on my nose.</p>
+
+      <p class="reveal">It hurt me so much. I could smell my own blood. My eyes filled up with water.</p>
+
+      <p class="reveal">I looked at the rake. I was so angry at it.</p>
+
+      <p class="reveal dialogue">"Bad rake! Bad rake! You hurt me!"</p>
+
+      <p class="reveal">I wanted to punish that rake.</p>
+
+      <p class="reveal">But the rake just lay there.</p>
+
+      <p class="reveal">The rake didn't know it hurt me. The rake didn't mean to hurt me. And yet I was filled with rage at that rake.</p>
+
+      <p class="reveal" style="font-family:var(--font-serif);font-size:1.3em;margin-top:2rem">Sometimes there is #Nothing2Forgive.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== ABOUT THE BOOK ===== -->
+<section class="section">
+  <div class="container">
+    <h4 class="reveal">About the Book</h4>
+    <div style="max-width:680px">
+      <p class="reveal"><em>The Rake</em> is a true story of a boy stepping on a rake and hurting himself. He is outraged by this and demands the rake be punished. It's a simple story to discuss a simple truth. Sometimes there is #Nothing2Forgive. Just because you feel hurt or angry doesn't mean that you have a good reason to seek revenge.</p>
+
+      <p class="reveal">Every week we read of people being attacked by outragists who feel justified in attacking others due to some small slight. It's the hope of this story to remind you to consider other possibilities when you feel wronged.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== ABOUT THE AUTHOR ===== -->
+<section class="section">
+  <div class="container">
+    <h4 class="reveal">About the Author</h4>
+    <div style="max-width:680px">
+      <p class="reveal">I'm Peter Whelan, author of the jury award winning book <em>The Rake</em>, available on Amazon. I've spent my career in IT and cybersecurity. I live in Mississauga with my wife Annie and our son Peter. We named him after my dad.</p>
+
+      <p class="reveal">If you would like me to speak to your group about the lesson of the rake and how it relates to the people you deal with every day, email <a href="mailto:bookings@TheRakeBook.com">bookings@TheRakeBook.com</a>.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== RELATED POSTS ===== -->
+<section class="section">
+  <div class="container">
+    <h4 class="reveal">Related Posts</h4>
+    <div class="article-grid" style="margin-top:1.5rem">
+      <div class="article-card reveal">
+        <div class="meta">June 3, 2016</div>
+        <h3>Award Winning Author</h3>
+        <p class="preview">I'm now the award winning author of The Rake! I'm happy my book was chosen to win the Emerging Literary Arts award from a jury of 8 nominees. Mississauga News coverage. Rogers TV award gala broadcast.</p>
+        <span class="category">The Rake</span>
+      </div>
+      <div class="article-card reveal">
+        <div class="meta">March 31, 2016</div>
+        <h3>MARTY Award Nomination</h3>
+        <p class="preview">The Rake was nominated for a MARTY award in the Emerging Literary Arts category, up against 6 other nominees.</p>
+        <span class="category">The Rake</span>
+      </div>
+      <div class="article-card reveal">
+        <div class="meta">March 31, 2016</div>
+        <h3>Lizy T Interview</h3>
+        <p class="preview">Thanks to my publisher Jessica at Upon A Star Books I had my first interview for The Rake. The interview audio segment begins at the 8:30 mark.</p>
+        <span class="category">The Rake</span>
+      </div>
+      <div class="article-card reveal">
+        <div class="meta">January 16, 2016</div>
+        <h3>Throw the First Stone</h3>
+        <p class="preview">My story of getting smacked in the face with a rake is meant to teach an ancient lesson. The Gospel of John adultery narrative — "Let he who is without sin cast the first stone." #Nothing2Forgive</p>
+        <span class="category">The Rake</span>
+      </div>
+      <div class="article-card reveal">
+        <div class="meta">January 5, 2016</div>
+        <h3>Revenge and Honour Killings</h3>
+        <p class="preview">The 1987 movie The Untouchables, the Aaron Burr–Alexander Hamilton duel, escalatory conflict resolution, and honor killings in contemporary practice. #NothingToForgive and its application to The Rake.</p>
+        <span class="category">The Rake</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-inner">
+      <span class="footer-copy">&copy; 2026 Peter Whelan</span>
+      <ul class="footer-links">
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="the-rake.html">The Rake</a></li>
+        <li><a href="whattoknowshow.html">WTK Show</a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+<script src="main.js"></script>
+<script>
+  const title = "The Rake";
+  const words = title.split(' ');
+  const h1 = document.getElementById('heroTitle');
+  words.forEach((word, i) => {
+    const span = document.createElement('span');
+    span.className = 'word';
+    span.textContent = word + ' ';
+    span.style.transitionDelay = (100 + Math.random() * 400) + 'ms';
+    h1.appendChild(span);
+  });
+  requestAnimationFrame(() => {
+    setTimeout(() => {
+      h1.querySelectorAll('.word').forEach(w => w.classList.add('visible'));
+      document.getElementById('heroSub').classList.add('visible');
+      document.getElementById('heroCta').classList.add('visible');
+    }, 100);
+  });
+</script>
+</body>
+</html>

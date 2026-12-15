@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>What to Know About Clean Code — Peter Whelan</title>
+  <meta name="description" content="Transcript of Peter Whelan&#x27;s What To Know Show episode — What to Know About Clean Code.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
+  <link rel="canonical" href="https://www.peterwhelan.com/transcripts/clean-code.html">
+  <meta property="og:title" content="What to Know About Clean Code — Peter Whelan">
+  <meta property="og:description" content="Transcript of Peter Whelan&#x27;s What To Know Show episode — What to Know About Clean Code.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://www.peterwhelan.com/transcripts/clean-code.html">
+
+<script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "What to Know About Clean Code",
+    "description": "Transcript of Peter Whelan&#x27;s What To Know Show episode — What to Know About Clean Code.",
+    "author": {
+      "@type": "Person",
+      "name": "Peter Whelan"
+    },
+    "publisher": {
+      "@type": "Person",
+      "name": "Peter Whelan"
+    },
+    "url": "https://www.peterwhelan.com/transcripts/clean-code.html",
+    "video": {
+      "@type": "VideoObject",
+      "name": "What to Know About Clean Code",
+      "description": "Transcript of Peter Whelan&#x27;s What To Know Show episode — What to Know About Clean Code.",
+      "thumbnailUrl": "https://img.youtube.com/vi/-AJ4dw3UeBc/maxresdefault.jpg",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/-AJ4dw3UeBc",
+      "uploadDate": "2018-01-01"
+    }
+  }
+</script>
+</head>
+<body>
+<a href="#main-content" class="skip-link">Skip to content</a>
+<nav class="nav"><div class="nav-inner"><a href="../index.html" class="nav-logo">Peter Whelan</a><button class="nav-hamburger" aria-label="Menu" aria-expanded="false" aria-controls="navLinks" onclick="this.classList.toggle('open');document.getElementById('navLinks').classList.toggle('open');this.setAttribute('aria-expanded',this.classList.contains('open'))"><span></span><span></span><span></span></button><ul class="nav-links" id="navLinks"><li><a href="../about.html">About</a></li><li><a href="../services.html">Security Services</a></li><li><a href="../the-rake.html">The Rake</a></li><li><a href="../whattoknowshow.html">What To Know Show</a></li><li><a href="mailto:Peter@PeterWhelan.com" class="nav-cta">Get in Touch</a></li></ul></div></nav>
+
+
+<main id="main-content">
+<section class="hero hero-short"><div class="container"><div class="hero-content">
+  <h4><a href="../whattoknowshow.html" style="text-decoration:none;color:var(--text-muted)">&larr; Back to What To Know Show</a></h4>
+  <h1 id="heroTitle"><noscript>What to Know About Clean Code</noscript></h1>
+  <p style="font-size:0.85rem;color:var(--text-muted);margin-top:0.5rem">September 19, 2019 &middot; by Peter Whelan &middot; Book Invitations</p>
+</div></div></section>
+
+<section class="section" style="padding-top:2rem"><div class="container"><div style="max-width:720px">
+  <div class="video-wrapper">
+    <iframe src="https://www.youtube-nocookie.com/embed/-AJ4dw3UeBc" title="What to Know About Clean Code" allowfullscreen loading="lazy"></iframe>
+  </div>
+</div></div></section>
+
+<section class="section"><div class="container">
+  <h4 class="reveal">Transcript</h4>
+  <div class="rake-story">
+    <p class="reveal">What is clean code? Why does it matter?</p>
+    <p class="reveal">Can clean code set YOU on the path to programmer glory?</p>
+    <p class="reveal">If you make your living programming, “Clean Code, a handbook of agile software craftsmanship” is for you.</p>
+    <p class="reveal">It’s useful regardless of the languages or methodologies you are using.</p>
+    <p class="reveal">I’ve hired, trained and managed dozens of programmers and I’ve got some strong opinions. In interviews, I ask what books you’ve read.</p>
+    <p class="reveal">If you mention “Clean Code”, that’s a point in your favour.</p>
+    <p class="reveal">Personally, I’ve gotten over a hundred thousand dollars in benefit from it.</p>
+    <p class="reveal">G’day! Welcome my friend to WTK, the “What to know” show.</p>
+    <p class="reveal">I’m your host Peter, Whelan.</p>
+    <p class="reveal">I prefer clean code over dirty code OR tidy code over messy code.  Work through this book to know what I mean by that.</p>
+    <p class="reveal">I HAVE worked with programmers who thought “I’m so GOOD I know it all, nothing for me to learn”</p>
+    <p class="reveal">WELL, not to be impolite, but, a programmer who stops learning is average and is on their way to being below average.</p>
+    <p class="reveal">But, that’s other people, not you. You’re watching this.  You’re improving your skills.</p>
+    <p class="reveal">As you know, you’re going to have to put effort into your career.</p>
+    <p class="reveal">Working through this book is a useful exercise that takes 4 to 6 days of effort.</p>
+    <p class="reveal">Notice that I said, “days of effort” I make the distinction between the days of effort and the duration.</p>
+    <p class="reveal">That’s an important distinction.</p>
+    <p class="reveal">Most of us are too busy delivering on the demands of the business to reflect on the process of programming.</p>
+    <p class="reveal">Fortunately, Robert Martin and the other authors I recommend, have put a good deal of thought into it. They share what they’ve learned through books, videos and consulting.</p>
+    <p class="reveal">Robert aims to bring more professionalism to our field.  I’ve heard him use this analogy.</p>
+    <p class="reveal">Imagine you are surgeon and your patient is screaming at you to remove their appendix before it bursts.</p>
+    <p class="reveal">You reply “I have to wash my hands first.”</p>
+    <p class="reveal">Your patient says, “Forget it, operate now, I can’t wait, I waive all liability.”</p>
+    <p class="reveal">A surgeon would be committing malpractice if she complied with that demand.</p>
+    <p class="reveal">The surgery might be a success, but the patient could die from infection.</p>
+    <p class="reveal">Likewise, you may have a boss who demands you keep cranking out new features without testing or cleaning up the code.  You could be killing the business for short term gain.  The way to go fast is to keep the code clean.</p>
+    <p class="reveal">The time you save by not testing and refactoring is used up later dealing with complaints of bugs in a lousy product.</p>
+    <p class="reveal">Clean code requires attention to detail.</p>
+    <p class="reveal">That’s why I use the Van Halen test when I’m hiring. Check out my job openings video if you’re curious about that.</p>
+    <p class="reveal">A Bob has predicted that, if you’re not doing Test Driven Development, then you won’t be able call yourself a professional.</p>
+    <p class="reveal">That got my attention.  It’s kind of insulting. It fits in a tweet and what’s Twitter for if not insulting strangers?</p>
+    <p class="reveal">I’ve worked with professionals who aren’t using TDD.  But the idea is “directionally pleasing”,  I like where he’s headed with best practices.  Watch my “What to know show on TDD” to get started with that.</p>
+    <p class="reveal">Apply what you learn in “Clean Code” to reduce your code review WTF per minute rate.</p>
+    <p class="reveal">It’s funny because it’s true. I work through “Clean Code” from time to time.</p>
+    <p class="reveal">The book hasn’t changed since 2008, but I have.</p>
+    <p class="reveal">I have more experience, more questions, new realizations. HOLD. There’s a lot in here.</p>
+    <p class="reveal">Reading will only get you so far.  Teach these concepts to a coworker.</p>
+    <p class="reveal">The more you share, the better you’ll understand it and we’ll all do a better job.</p>
+    <p class="reveal">Odds are, you won’t grasp everything on your first pass.  By working through this repeatedly, you’ll be a better programmer. If you want to be.</p>
+    <p class="reveal">Discuss this online or with a coworker.</p>
+    <p class="reveal">The more you share, the better you’ll understand it.</p>
+  </div>
+</div></section>
+
+</main>
+
+<footer class="footer"><div class="container"><div class="footer-inner"><span class="footer-copy">&copy; 2026 Peter Whelan</span><ul class="footer-links"><li><a href="../about.html">About</a></li><li><a href="../services.html">Services</a></li><li><a href="../the-rake.html">The Rake</a></li><li><a href="../whattoknowshow.html">WTK Show</a></li></ul></div></div></footer>
+<script src="../main.js"></script>
+<script>
+const title="What to Know About Clean Code";const words=title.split(' ');const h1=document.getElementById('heroTitle');words.forEach((word,i)=>{const span=document.createElement('span');span.className='word';span.textContent=word+' ';span.style.transitionDelay=(100+Math.random()*400)+'ms';h1.appendChild(span)});requestAnimationFrame(()=>{setTimeout(()=>{h1.querySelectorAll('.word').forEach(w=>w.classList.add('visible'))},100)});
+</script>
+</body></html>

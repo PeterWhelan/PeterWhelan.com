@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>What to Know About Refactoring — Peter Whelan</title>
+  <meta name="description" content="Transcript of Peter Whelan&#x27;s What To Know Show episode — What to Know About Refactoring.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
+  <link rel="canonical" href="https://www.peterwhelan.com/transcripts/refactoring.html">
+  <meta property="og:title" content="What to Know About Refactoring — Peter Whelan">
+  <meta property="og:description" content="Transcript of Peter Whelan&#x27;s What To Know Show episode — What to Know About Refactoring.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://www.peterwhelan.com/transcripts/refactoring.html">
+
+<script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "What to Know About Refactoring",
+    "description": "Transcript of Peter Whelan&#x27;s What To Know Show episode — What to Know About Refactoring.",
+    "author": {
+      "@type": "Person",
+      "name": "Peter Whelan"
+    },
+    "publisher": {
+      "@type": "Person",
+      "name": "Peter Whelan"
+    },
+    "url": "https://www.peterwhelan.com/transcripts/refactoring.html",
+    "video": {
+      "@type": "VideoObject",
+      "name": "What to Know About Refactoring",
+      "description": "Transcript of Peter Whelan&#x27;s What To Know Show episode — What to Know About Refactoring.",
+      "thumbnailUrl": "https://img.youtube.com/vi/0Fpp8PA-UDY/maxresdefault.jpg",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/0Fpp8PA-UDY",
+      "uploadDate": "2018-01-01"
+    }
+  }
+</script>
+</head>
+<body>
+<a href="#main-content" class="skip-link">Skip to content</a>
+<nav class="nav"><div class="nav-inner"><a href="../index.html" class="nav-logo">Peter Whelan</a><button class="nav-hamburger" aria-label="Menu" aria-expanded="false" aria-controls="navLinks" onclick="this.classList.toggle('open');document.getElementById('navLinks').classList.toggle('open');this.setAttribute('aria-expanded',this.classList.contains('open'))"><span></span><span></span><span></span></button><ul class="nav-links" id="navLinks"><li><a href="../about.html">About</a></li><li><a href="../services.html">Security Services</a></li><li><a href="../the-rake.html">The Rake</a></li><li><a href="../whattoknowshow.html">What To Know Show</a></li><li><a href="mailto:Peter@PeterWhelan.com" class="nav-cta">Get in Touch</a></li></ul></div></nav>
+
+
+<main id="main-content">
+<section class="hero hero-short"><div class="container"><div class="hero-content">
+  <h4><a href="../whattoknowshow.html" style="text-decoration:none;color:var(--text-muted)">&larr; Back to What To Know Show</a></h4>
+  <h1 id="heroTitle"><noscript>What to Know About Refactoring</noscript></h1>
+  <p style="font-size:0.85rem;color:var(--text-muted);margin-top:0.5rem">September 19, 2019 &middot; by Peter Whelan &middot; Book Invitations</p>
+</div></div></section>
+
+<section class="section" style="padding-top:2rem"><div class="container"><div style="max-width:720px">
+  <div class="video-wrapper">
+    <iframe src="https://www.youtube-nocookie.com/embed/0Fpp8PA-UDY" title="What to Know About Refactoring" allowfullscreen loading="lazy"></iframe>
+  </div>
+</div></div></section>
+
+<section class="section"><div class="container">
+  <h4 class="reveal">Transcript</h4>
+  <div class="rake-story">
+    <p class="reveal">What is REfactoring? For that matter, what’s factoring?</p>
+    <p class="reveal">If you make your living programming, refactoring is for you.  I bet you’re already familiar with refactoring concepts, even if you’ve never heard the term before.  Welcome my friend to WTK, the “What to know” show.</p>
+    <p class="reveal">I’m your host Peter, Whelan.</p>
+    <p class="reveal">I won an award for my first book, The Rake.  As a writer, I’ve found its sometimes useful to write badly.</p>
+    <p class="reveal">If I’m stuck and can’t write something good, then I write something bad. Then I keep rewriting it until it’s as good as I can make it.</p>
+    <p class="reveal">As a programmer, you’ll often rewrite existing code. You’re not going to write ideal code the first time, every time.</p>
+    <p class="reveal">I’ve hired, trained and managed dozens of programmers. I always ask what books you’ve read. If this is one of them, that’s a point in your favour.</p>
+    <p class="reveal">I graduated from a computer science program, but I don’t call myself a scientist.  Science makes falsifiable predictions.</p>
+    <p class="reveal">When people feel the need to add science to a discipline, it’s not what I’d call a true science.</p>
+    <p class="reveal">Political science, social science, management science aren’t what I think of as real science.</p>
+    <p class="reveal">Years ago my title was software engineer, but I don’t call myself an engineer.</p>
+    <p class="reveal">Programming isn’t engineering, it’s a craft.  Refactoring is a craft.  It’s kind of like weeding a garden.</p>
+    <p class="reveal">As you know, programming requires attention to detail. That’s why I use the Van Halen test when I’m hiring. Watch my job openings video if you’re curious about that.</p>
+    <p class="reveal">In programming, factoring is the process of breaking a complex system down into easy to understand pieces.</p>
+    <p class="reveal">So, what is REfactoring?  Most schools aren’t teaching it.</p>
+    <p class="reveal">REfactoring is the process of safely changing small bits of code to make a better, more readable program.</p>
+    <p class="reveal">How do you safely change a program? You have automated tests that alert you when you’ve broken something.</p>
+    <p class="reveal">Before this book, I called it cleaning up the code.</p>
+    <p class="reveal">Refactoring was published in 1999 and it still holds up for the most part. Before you read it, you should be familiar with object oriented concepts such as encapsulation, delegation and reflection.</p>
+    <p class="reveal">Refactoring gave names to the dozens of things we do when cleaning up code which makes it a teachable skill.</p>
+    <p class="reveal">The author, Martin Fowler, helpfully provides us with Refactoring.com a catalog of the refactorings found in here.</p>
+    <p class="reveal">Refactoring is the process of safely changing small bits of code to make it easier to understand and maintain.</p>
+    <p class="reveal">The example in the book is built around a video store rental program. Now, I know what you’re thinking.  What’s a video store?</p>
+    <p class="reveal">Let me help you out.</p>
+    <p class="reveal">You see, a long time ago, in every neighbourhood there were places called video stores. You would drive to one in the hopes of renting a movie on a tape or DVD.  You’d walk up and down long aisles, looking at hundreds of empty boxes that represented movies.</p>
+    <p class="reveal">You’d take the empty box to the checkout and the clerk would hand you that movie. You’d take it home and forget about it. After a month or two, you’d find it, at which point you’d take it back to the store and pay thousands in late fees.</p>
+    <p class="reveal">It was a blockbuster business. Now I know what you’re thinking. Can a book from those primitive times still be useful?  Yes! ABSOLUTELY! I’m older than it and I’m still useful.</p>
+    <p class="reveal">But, skip the chapter on tools, that’s completely outdated.  The rest of the lessons still hold up. You’ll get the gist of it, even if you don’t work in Java or have never rented a video.</p>
+    <p class="reveal">To demystify refactoring, read these four first.</p>
+    <p class="reveal">One, the Extract method. Two, the Move method, Three, the whole chapter on simplifying conditional expressions.</p>
+    <p class="reveal">And finally, Rename is the most common one that I use when I’m trying to get my head around code. Use descriptive and meaningful phrases, DAMP for short.</p>
+    <p class="reveal">My favourite tip is that when I feel a need to explain what the code is doing with comments, decompose it into a method with descriptive names.</p>
+    <p class="reveal">Comments are for WHY the code is there</p>
+    <p class="reveal">If you need comments to explain WHAT the code is doing, simplify the code.</p>
+    <p class="reveal">The code will ALWAYS tell you WHAT the code is doing.</p>
+    <p class="reveal">Remember, a key condition of refactoring is that you have automated tests in place.</p>
+    <p class="reveal">That way you can feel confident that your changes haven’t broken anything.</p>
+    <p class="reveal">Read and use refactoring, improving the design of existing code.  You’ll be a better programmer!</p>
+    <p class="reveal">If you want to be.</p>
+    <p class="reveal">What’s that?  A 2019 edition just came out?  Oh! Well, get the latest edition then, I’m sure it’s great too.</p>
+    <p class="reveal">Discuss refactoring with a coworker.</p>
+    <p class="reveal">The more you share, the better you’ll understand it.</p>
+  </div>
+</div></section>
+
+</main>
+
+<footer class="footer"><div class="container"><div class="footer-inner"><span class="footer-copy">&copy; 2026 Peter Whelan</span><ul class="footer-links"><li><a href="../about.html">About</a></li><li><a href="../services.html">Services</a></li><li><a href="../the-rake.html">The Rake</a></li><li><a href="../whattoknowshow.html">WTK Show</a></li></ul></div></div></footer>
+<script src="../main.js"></script>
+<script>
+const title="What to Know About Refactoring";const words=title.split(' ');const h1=document.getElementById('heroTitle');words.forEach((word,i)=>{const span=document.createElement('span');span.className='word';span.textContent=word+' ';span.style.transitionDelay=(100+Math.random()*400)+'ms';h1.appendChild(span)});requestAnimationFrame(()=>{setTimeout(()=>{h1.querySelectorAll('.word').forEach(w=>w.classList.add('visible'))},100)});
+</script>
+</body></html>

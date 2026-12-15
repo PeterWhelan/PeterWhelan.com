@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The What To Know Show — Peter Whelan</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    .filter-bar { margin-bottom: 2rem; }
+    .article-card[data-category] { transition: opacity 0.3s, transform 0.3s; }
+    .article-card.hidden { display: none; }
+  </style>
+  <meta name="description" content="The What To Know Show by Peter Whelan — 33 episodes covering books, technology, fitness, career development, and life lessons. Watch on YouTube.">
+  <link rel="canonical" href="https://www.peterwhelan.com/whattoknowshow.html">
+  <meta property="og:title" content="The What To Know Show — Peter Whelan">
+  <meta property="og:description" content="33 episodes on books, technology, fitness, career, and life lessons.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.peterwhelan.com/whattoknowshow.html">
+</head>
+<body>
+<a href="#main-content" class="skip-link">Skip to content</a>
+
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo">Peter Whelan</a>
+    <button class="nav-hamburger" aria-label="Menu" aria-expanded="false" aria-controls="navLinks" onclick="this.classList.toggle('open');document.getElementById('navLinks').classList.toggle('open');this.setAttribute('aria-expanded',this.classList.contains('open'))">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="about.html">About</a></li>
+      <li><a href="services.html">Security Services</a></li>
+      <li><a href="the-rake.html">The Rake</a></li>
+      <li><a href="whattoknowshow.html" class="active">What To Know Show</a></li>
+      <li><a href="mailto:Peter@PeterWhelan.com" class="nav-cta">Get in Touch</a></li>
+    </ul>
+  </div>
+</nav>
+
+
+<main id="main-content">
+<section class="hero hero-short">
+  <div class="container">
+    <div class="hero-content">
+      <h4>The What To Know Show</h4>
+      <h1 id="heroTitle"><noscript>Books, tech, fitness, and life — one episode at a time.</noscript></h1>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FILTER & ARTICLES ===== -->
+<section class="section">
+  <div class="container">
+    <div class="filter-bar">
+      <div class="tags" id="filterTags">
+        <span class="tag active" data-filter="all">All</span>
+        <span class="tag" data-filter="book-invitations">Book Invitations</span>
+        <span class="tag" data-filter="computers">Computers</span>
+        <span class="tag" data-filter="career">Career</span>
+        <span class="tag" data-filter="education">Education</span>
+        <span class="tag" data-filter="fun">Fun</span>
+      </div>
+    </div>
+
+    <div class="article-grid" id="articleGrid">
+
+      <!-- ===== PAGE 1 ARTICLES ===== -->
+      <div class="article-card reveal" data-category="fun">
+        <div class="meta">August 9, 2020</div>
+        <h3>What To Know About the Bowflex Maxtrainer M7</h3>
+        <p class="preview">Have you given up on ever getting in shape? A detailed review of the Bowflex Max Trainer M7 — combining stair stepper and elliptical, burning calories 2.5 times faster than treadmills while being gentler on joints. 11 workout programs, 14-minute high-intensity sessions. <a href="transcripts/bowflex-maxtrainer-m7.html" style="color:var(--accent-rust);font-weight:500;display:inline">More</a></p>
+        <span class="category">Fun</span>
+        <div class="video-wrapper" style="margin-top:1rem">
+          <iframe src="https://www.youtube-nocookie.com/embed/4iNXFrmFCGE" title="Bowflex Maxtrainer M7" allowfullscreen loading="lazy"></iframe>
+        </div>
+      </div>
+
+      <div class="article-card reveal" data-category="fun">
+        <div class="meta">August 6, 2020</div>
+        <h3>What To Know About Slacklining</h3>
+        <p class="preview">Falls are the leading cause of fatal injuries in people over 65. Your balance gets worse as you get older. Studies have proven that balancing on one foot can help. Eye forward, toes forward, smile, hands up and loose, smile. <a href="transcripts/slacklining.html" style="color:var(--accent-rust);font-weight:500;display:inline">More</a></p>
+        <span class="category">Fun</span>
+        <div class="video-wrapper" style="margin-top:1rem">
+          <iframe src="https://www.youtube-nocookie.com/embed/BdbaRIa9P-I" title="Slacklining" allowfullscreen loading="lazy"></iframe>
+        </div>
+      </div>
+
+      <div class="article-card reveal" data-category="career education">
+        <div class="meta">March 13, 2020 &middot; 7 min read</div>
+        <h3>What to Know About Toastmasters Virtual Meetings</h3>
+        <p class="preview">To prevent overwhelming our health care system, we are practicing physical distancing to slow the spread. A comprehensive guide to conducting Toastmasters meetings online using Zoom, with role-specific instructions for greeters, timers, evaluators, and vote counters. <a href="transcripts/toastmasters-virtual-meetings.html" style="color:var(--accent-rust);font-weight:500;display:inline">More</a></p>
+        <span class="category">Career</span>
+      </div>
+
+      <div class="article-card reveal" data-category="computers education">
+        <div class="meta">November 30, 2019</div>
+        <h3>What to Know About Social Media</h3>
+        <p class="preview">It's easier than ever to stand up and be heard. It's harder than ever to stand out. You can create content on your own platform and distribute it everywhere. Curated alternatives to Google, Facebook, YouTube, and Twitter. <a href="transcripts/social-media.html" style="color:var(--accent-rust);font-weight:500;display:inline">More</a></p>
+        <span class="category">Computers</span>
+      </div>
+
+      <div class="article-card reveal" data-category="computers education">
+        <div class="meta">October 4, 2019 &middot; Updated March 23, 2021</div>
+        <h3>What to Know About Multi Factor Authentication</h3>
+        <p class="preview">Something you have, something you know, something you are. SMS as a second factor is now considered worse than no second factor at all. Recommends authenticator apps and USB security keys like Yubikey. <a href="transcripts/multi-factor-authentication.html" style="color:var(--accent-rust);font-weight:500;display:inline">More</a></p>
+        <span class="category">Computers</span>
+        <div class="video-wrapper" style="margin-top:1rem">
+          <iframe src="https://www.youtube-nocookie.com/embed/ILAnbNVEoAk" title="Multi Factor Authentication" allowfullscreen loading="lazy"></iframe>
+        </div>
+      </div>
+
+      <div class="article-card reveal" data-category="book-invitations computers education">
+        <div class="meta">September 20, 2019</div>
+        <h3>What to Know About The Pragmatic Programmer</h3>
+        <p class="preview">If you make your living programming, The Pragmatic Programmer: From Journeyman to Master is for you. DRY (Don't Repeat Yourself), DAMP (Descriptive And Meaningful Phrases), and why developers spend ten times more hours reading code than writing it. <a href="transcripts/pragmatic-programmer.html" style="color:var(--accent-rust);font-weight:500;display:inline">More</a></p>
+        <span class="category">Book Invitations</span>
+        <div class="video-wrapper" style="margin-top:1rem">
+          <iframe src="https://www.youtube-nocookie.com/embed/4yQtztHmct4" title="The Pragmatic Programmer" allowfullscreen loading="lazy"></iframe>
+        </div>
+      </div>
+
+      <div class="article-card reveal" data-category="book-invitations career computers">
+        <div class="meta">September 19, 2019</div>
+        <h3>What to Know About Clean Code</h3>
+        <p class="preview">What is clean code? Why does it matter? Robert Martin's seminal work on agile software craftsmanship. The way to go fast is to keep the code clean. Shortcuts create technical debt through bugs and maintenance problems. <a href="transcripts/clean-code.html" style="color:var(--accent-rust);font-weight:500;display:inline">More</a></p>
+        <span class="category">Book Invitations</span>
+        <div class="video-wrapper" style="margin-top:1rem">
+          <iframe src="https://www.youtube-nocookie.com/embed/-AJ4dw3UeBc" title="Clean Code" allowfullscreen loading="lazy"></iframe>
+        </div>
+      </div>
+
+      <div class="article-card reveal" data-category="book-invitations career computers">
+        <div class="meta">September 19, 2019</div>
+        <h3>What to Know About Test Driven Development</h3>
+        <p class="preview">When your life depends on computer code, how reliable do you want that code to be? Kent Beck's book on writing tests before implementing code. The distinction between unit testing and class testing — focus on behavior, not implementation. <a href="transcripts/test-driven-development.html" style="color:var(--accent-rust);font-weight:500;display:inline">More</a></p>
+        <span class="category">Book Invitations</span>
+        <div class="video-wrapper" style="margin-top:1rem">
+          <iframe src="https://www.youtube-nocookie.com/embed/rNRKsV7NbZQ" title="Test Driven Development" allowfullscreen loading="lazy"></iframe>
+        </div>
+      </div>
+
+      <div class="article-card reveal" data-category="book-invitations career computers">
+        <div class="meta">September 19, 2019</div>
+        <h3>What to Know About The Clean Coder</h3>
+        <p class="preview">What is a clean coder? Robert Martin's book on professionalism in programming. A professional takes a disciplined approach to self education. Could save you hundreds of thousands of dollars in salaries, frustration and wasted time. <a href="transcripts/clean-coder.html" style="color:var(--accent-rust);font-weight:500;display:inline">More</a></p>
+        <span class="category">Book Invitations</span>
+        <div class="video-wrapper" style="margin-top:1rem">
+          <iframe src="https://www.youtube-nocookie.com/embed/02JVBRMcKco" title="The Clean Coder" allowfullscreen loading="lazy"></iframe>
+        </div>
+      </div>
+
+      <div class="article-card reveal" data-category="book-invitations career computers">
+        <div class="meta">September 19, 2019</div>
+        <h3>What to Know About Refactoring</h3>
+        <p class="preview">What is refactoring? Safely changing small bits of code to make a better, more readable program. Martin Fowler's 1999 classic. Extract Method, Move Method, Simplifying Conditional Expressions, Rename. Comments should explain WHY, not WHAT. <a href="transcripts/refactoring.html" style="color:var(--accent-rust);font-weight:500;display:inline">More</a></p>
+        <span class="category">Book Invitations</span>
+        <div class="video-wrapper" style="margin-top:1rem">
+          <iframe src="https://www.youtube-nocookie.com/embed/0Fpp8PA-UDY" title="Refactoring" allowfullscreen loading="lazy"></iframe>
+        </div>
+      </div>
+
+      <!-- ===== PAGE 2 ARTICLES ===== -->
+      <div class="article-card reveal" data-category="book-invitations career computers">
+        <div class="meta">September 16, 2019</div>
+        <h3>What to Know Professional Programmers Playlist</h3>
+        <p class="preview">Pete's Professional Programmers Playlist. What does every successful tech company have in common? Google, Apple, SOTI. They all invest in their people. Recommendations for Clean Coder, Pragmatic Programmer, TDD, Refactoring, Clean Code, Scrum, Toastmasters, Don't Make Me Think. <a href="transcripts/professional-programmers-playlist.html" style="color:var(--accent-rust);font-weight:500;display:inline">More</a></p>
+        <span class="category">Book Invitations</span>
+        <div class="video-wrapper" style="margin-top:1rem">
+          <iframe src="https://www.youtube-nocookie.com/embed/Eb5LCNPA794" title="Professional Programmers Playlist" allowfullscreen loading="lazy"></iframe>
+        </div>
+      </div>
+
+      <div class="article-card reveal" data-category="book-invitations career computers">
+        <div class="meta">September 16, 2019</div>
+        <h3>What to Know About Mental Models</h3>
+        <p class="preview">Is it possible to learn better ways of thinking? ABSOLUTELY! Shane Parrish's The Great Mental Models: General Thinking Concepts. 100+ mental models, Farnham Street, Charlie Munger wisdom on acquiring worldly wisdom. <a href="transcripts/mental-models.html" style="color:var(--accent-rust);font-weight:500;display:inline">More</a></p>
+        <span class="category">Book Invitations</span>
+        <div class="video-wrapper" style="margin-top:1rem">
+          <iframe src="https://www.youtube-nocookie.com/embed/GIRdkFHxmAE" title="Mental Models" allowfullscreen loading="lazy"></iframe>
+        </div>
+      </div>
+
+      <div class="article-card reveal" data-category="career fun">
+        <div class="meta">September 16, 2019</div>
+        <h3>What To Know About Toastmasters</h3>
+        <p class="preview">If Alexa speaks with more vocal variety than you do, you might want to join Toastmasters. Meadowvale Toastmasters Club 585043, Thursday 6:30 pm meetings, table topics, prepared speeches, and Peter's 20-year journey. <a href="transcripts/toastmasters.html" style="color:var(--accent-rust);font-weight:500;display:inline">More</a></p>
+        <span class="category">Career</span>
+        <div class="video-wrapper" style="margin-top:1rem">
+          <iframe src="https://www.youtube-nocookie.com/embed/gPNhZMWGbIk" title="Toastmasters" allowfullscreen loading="lazy"></iframe>
+        </div>
+      </div>
+
+      <div class="article-card reveal" data-category="education">
+        <div class="meta">April 22, 2019</div>
+        <h3>What To Know About Gen IV Power</h3>
+        <p class="preview">Generation IV nuclear power advantages compared to renewable limitations. Nuclear futurist Mark Schneider's work. 3 million annual fossil fuel deaths. A 10,000 year uranium supply projection. <a href="transcripts/gen-iv-power.html" style="color:var(--accent-rust);font-weight:500;display:inline">More</a></p>
+        <span class="category">Education</span>
+        <div class="video-wrapper" style="margin-top:1rem">
+          <iframe src="https://www.youtube-nocookie.com/embed/4UdJH5Kuz-4" title="Gen IV Power" allowfullscreen loading="lazy"></iframe>
+        </div>
+      </div>
+
+      <div class="article-card reveal" data-category="book-invitations">
+        <div class="meta">May 4, 2018</div>
+        <h3>What To Know About Scrum</h3>
+        <p class="preview">Scrum — The Art of Doing Twice as Much in Half the Time by Jeff Sutherland. OODA loop, Deming cycle, 3-9 person teams, 15-minute daily standups, the healthcare.gov $2B failure example, happiness retrospectives. <a href="transcripts/scrum.html" style="color:var(--accent-rust);font-weight:500;display:inline">More</a></p>
+        <span class="category">Book Invitations</span>
+        <div class="video-wrapper" style="margin-top:1rem">
+          <iframe src="https://www.youtube-nocookie.com/embed/zyRFSvtfdvg" title="Scrum" allowfullscreen loading="lazy"></iframe>
+        </div>
+      </div>
+
+      <div class="article-card reveal" data-category="book-invitations">
+        <div class="meta">May 4, 2018</div>
+        <h3>What To Know About The Laws of Lifetime Growth</h3>
+        <p class="preview">The Laws of Lifetime Growth by Dan Sullivan and Catherine Nomura. 10 Laws of Growth including making your future bigger than your past, learning greater than experience, gratitude bigger than success. A 1-hour read. <a href="transcripts/laws-of-lifetime-growth.html" style="color:var(--accent-rust);font-weight:500;display:inline">More</a></p>
+        <span class="category">Book Invitations</span>
+        <div class="video-wrapper" style="margin-top:1rem">
+          <iframe src="https://www.youtube-nocookie.com/embed/XfzwZ9jrPSQ" title="Laws of Lifetime Growth" allowfullscreen loading="lazy"></iframe>
+        </div>
+      </div>
+
+      <div class="article-card reveal" data-category="book-invitations">
+        <div class="meta">May 3, 2018</div>
+        <h3>What To Know About Mastering Bitcoin</h3>
+        <p class="preview">Mastering Bitcoin by Andreas Antonopoulos. The Byzantine generals problem, Bitcoin vs blockchain distinction, mining and consensus, encrypted keys, Satoshi Nakamoto's white paper, O'Reilly Publishing. <a href="transcripts/mastering-bitcoin.html" style="color:var(--accent-rust);font-weight:500;display:inline">More</a></p>
+        <span class="category">Book Invitations</span>
+        <div class="video-wrapper" style="margin-top:1rem">
+          <iframe src="https://www.youtube-nocookie.com/embed/vGuxKIy5sc4" title="Mastering Bitcoin" allowfullscreen loading="lazy"></iframe>
+        </div>
+      </div>
+
+      <div class="article-card reveal" data-category="fun">
+        <div class="meta">March 2, 2018</div>
+        <h3>What To Know Before You Open a Banana</h3>
+        <p class="preview">Multiple banana-opening methods: neck snapper, back snapper, flick method, wringer/twister, and the monkey/upside-down method. Demonstrated by Oneisha, Lori, and Annie. <a href="transcripts/open-a-banana.html" style="color:var(--accent-rust);font-weight:500;display:inline">More</a></p>
+        <span class="category">Fun</span>
+        <div class="video-wrapper" style="margin-top:1rem">
+          <iframe src="https://www.youtube-nocookie.com/embed/VuEPNlw6nwk" title="Open a Banana" allowfullscreen loading="lazy"></iframe>
+        </div>
+      </div>
+
+      <div class="article-card reveal" data-category="fun">
+        <div class="meta">March 2, 2018</div>
+        <h3>What To Know Before You Swing a Kettlebell</h3>
+        <p class="preview">Safety guidelines — no pets or kids nearby. Weight recommendations: women 25-30 lbs, men 35 lbs/16 kg. Proper form using hips and glutes, not arms. 10 sets of 10 reps in 10 minutes. Arm twists, figure-eights, uppercuts, crush curls, juggling. <a href="transcripts/swing-a-kettlebell.html" style="color:var(--accent-rust);font-weight:500;display:inline">More</a></p>
+        <span class="category">Fun</span>
+        <div class="video-wrapper" style="margin-top:1rem">
+          <iframe src="https://www.youtube-nocookie.com/embed/y5mgeu_QSRA" title="Kettlebell Swing" allowfullscreen loading="lazy"></iframe>
+        </div>
+      </div>
+
+      <div class="article-card reveal" data-category="computers">
+        <div class="meta">March 2, 2018</div>
+        <h3>What To Know About Blockchain</h3>
+        <p class="preview">Bitcoin vs blockchain distinction. Satoshi Nakamoto's Byzantine generals solution. Immutability, 100% availability since creation, consensus without central authority. International remittance: 5-9% Western Union fees vs blockchain. <a href="transcripts/blockchain.html" style="color:var(--accent-rust);font-weight:500;display:inline">More</a></p>
+        <span class="category">Computers</span>
+        <div class="video-wrapper" style="margin-top:1rem">
+          <iframe src="https://www.youtube-nocookie.com/embed/-g5WGAifVSY" title="Blockchain" allowfullscreen loading="lazy"></iframe>
+        </div>
+      </div>
+
+      <!-- ===== PAGE 3 ARTICLES ===== -->
+      <div class="article-card reveal" data-category="book-invitations">
+        <div class="meta">March 2, 2018</div>
+        <h3>What To Know About Win Bigly</h3>
+        <p class="preview">Win Bigly by Scott Adams. Trump prediction analysis, linguistic kill shots, oversimplification as persuasion, anger as a signal of successful persuasion. First audiobook purchase honoring Adams' recovery from spasmodic dysphonia. <a href="transcripts/win-bigly.html" style="color:var(--accent-rust);font-weight:500;display:inline">More</a></p>
+        <span class="category">Book Invitations</span>
+        <div class="video-wrapper" style="margin-top:1rem">
+          <iframe src="https://www.youtube-nocookie.com/embed/Rbc60-HZiuc" title="Win Bigly" allowfullscreen loading="lazy"></iframe>
+        </div>
+      </div>
+
+      <div class="article-card reveal" data-category="book-invitations">
+        <div class="meta">March 2, 2018</div>
+        <h3>What To Know About The Happiness Equation</h3>
+        <p class="preview">The Happiness Equation by Neil Pasricha. Want nothing + Do anything = Have everything. 9 secrets including: 90% brain processing vs 10% circumstances, appreciation, purpose, flow states, gratitude journaling, acts of kindness. <a href="transcripts/happiness-equation.html" style="color:var(--accent-rust);font-weight:500;display:inline">More</a></p>
+        <span class="category">Book Invitations</span>
+        <div class="video-wrapper" style="margin-top:1rem">
+          <iframe src="https://www.youtube-nocookie.com/embed/g5CN0Rh2YV0" title="The Happiness Equation" allowfullscreen loading="lazy"></iframe>
+        </div>
+      </div>
+
+      <div class="article-card reveal" data-category="book-invitations">
+        <div class="meta">March 2, 2018</div>
+        <h3>What To Know About Abusing Grace</h3>
+        <p class="preview">Abusing Grace by John Coyne. A 1930s-1940s Brudenell Ontario memoir. One-room schoolhouse with 30 students, wood-burning stoves, horse and buggy transport, party-line phones, folk remedies. Communities: Cormac, Wilno, Killaloe, Eganville, Barry's Bay. <a href="transcripts/abusing-grace.html" style="color:var(--accent-rust);font-weight:500;display:inline">More</a></p>
+        <span class="category">Book Invitations</span>
+        <div class="video-wrapper" style="margin-top:1rem">
+          <iframe src="https://www.youtube-nocookie.com/embed/n_eTs4u9t0Q" title="Abusing Grace" allowfullscreen loading="lazy"></iframe>
+        </div>
+      </div>
+
+      <div class="article-card reveal" data-category="book-invitations">
+        <div class="meta">March 2, 2018</div>
+        <h3>What To Know About 12 Rules For Life</h3>
+        <p class="preview">12 Rules For Life: An Antidote To Chaos by Dr. Jordan Peterson. Brilliant clinical psychologist from Harvard. Archetypes, metaphysics, nihilism, postmodernism. Individual responsibility and discipline. Freedom through discipline. <a href="transcripts/twelve-rules-for-life.html" style="color:var(--accent-rust);font-weight:500;display:inline">More</a></p>
+        <span class="category">Book Invitations</span>
+        <div class="video-wrapper" style="margin-top:1rem">
+          <iframe src="https://www.youtube-nocookie.com/embed/Y3q7D-z_xiM" title="12 Rules For Life" allowfullscreen loading="lazy"></iframe>
+        </div>
+      </div>
+
+      <div class="article-card reveal" data-category="computers">
+        <div class="meta">March 2, 2018</div>
+        <h3>What To Know About Passwords</h3>
+        <p class="preview">Password manager recommendation, 16+ character passphrases, haveibeenpwned.com checking, KeePass/Dashlane/LastPass comparison. 50% of people reuse passwords. Browser password generation criticism. <a href="transcripts/passwords.html" style="color:var(--accent-rust);font-weight:500;display:inline">More</a></p>
+        <span class="category">Computers</span>
+        <div class="video-wrapper" style="margin-top:1rem">
+          <iframe src="https://www.youtube-nocookie.com/embed/NzFkDbxDYuk" title="Passwords" allowfullscreen loading="lazy"></iframe>
+        </div>
+      </div>
+
+      <div class="article-card reveal" data-category="career computers">
+        <div class="meta">March 2, 2018</div>
+        <h3>What To Know About Job Openings</h3>
+        <p class="preview">200+ resumes received for a single role. Attention to detail matters. The Van Halen M&M test principle. The John Podesta phishing attack example. "How you do anything is how you do everything." <a href="transcripts/job-openings.html" style="color:var(--accent-rust);font-weight:500;display:inline">More</a></p>
+        <span class="category">Career</span>
+        <div class="video-wrapper" style="margin-top:1rem">
+          <iframe src="https://www.youtube-nocookie.com/embed/pp0UMPJpLG8" title="Job Openings" allowfullscreen loading="lazy"></iframe>
+        </div>
+      </div>
+
+      <!-- ===== PAGE 4 ARTICLES ===== -->
+      <div class="article-card reveal" data-category="career">
+        <div class="meta">March 2, 2018</div>
+        <h3>What To Know About Condominium Management</h3>
+        <p class="preview">If you're involved in the management of a condominium this episode is for you. Ontario's Protecting Condominium Owners Act, ACMO courses for RCM designation, ~1,000 RCMs vs 10,000 condo corporations. 4 mandatory courses, 2,000+ pages. <a href="transcripts/condominium-management.html" style="color:var(--accent-rust);font-weight:500;display:inline">More</a></p>
+        <span class="category">Career</span>
+        <div class="video-wrapper" style="margin-top:1rem">
+          <iframe src="https://www.youtube-nocookie.com/embed/dlHhzXzGiQA" title="Condominium Management" allowfullscreen loading="lazy"></iframe>
+        </div>
+      </div>
+
+      <div class="article-card reveal" data-category="career computers">
+        <div class="meta">March 2, 2018</div>
+        <h3>What To Know About Bitcoin</h3>
+        <p class="preview">I've been asked about Bitcoin a lot this year. 14-fold 2017 price increase, Mt. Gox failure ($670M+ losses), 1,000 individuals controlling 50%, no FDIC insurance, Metcalfe's Law network effects. 21 million cap, 2140 completion date. <a href="transcripts/bitcoin.html" style="color:var(--accent-rust);font-weight:500;display:inline">More</a></p>
+        <span class="category">Computers</span>
+        <div class="video-wrapper" style="margin-top:1rem">
+          <iframe src="https://www.youtube-nocookie.com/embed/c1tC_aHoy-Q" title="Bitcoin" allowfullscreen loading="lazy"></iframe>
+        </div>
+      </div>
+
+      <div class="article-card reveal" data-category="book-invitations">
+        <div class="meta">March 2, 2018</div>
+        <h3>What To Know About How To Fail At Almost Everything and Still Win Big</h3>
+        <p class="preview">How To Fail At Almost Everything and Still Win Big by Scott Adams. MBA, Dilbert creator, systems vs goals framework, talent stacking concept, daily processes over end results. Personal energy, affirmations, attitude, humor, happiness, diet, fitness. <a href="transcripts/how-to-fail.html" style="color:var(--accent-rust);font-weight:500;display:inline">More</a></p>
+        <span class="category">Book Invitations</span>
+        <div class="video-wrapper" style="margin-top:1rem">
+          <iframe src="https://www.youtube-nocookie.com/embed/V1kNPElHjak" title="How To Fail At Almost Everything" allowfullscreen loading="lazy"></iframe>
+        </div>
+      </div>
+
+      <div class="article-card reveal" data-category="career computers">
+        <div class="meta">March 2, 2018</div>
+        <h3>What To Know About Learning C# Programming</h3>
+        <p class="preview">An overview of C# for desktop and Xbox applications. If you make your living programming, or want to start, here's where to begin with one of the most versatile languages in the industry. <a href="transcripts/learning-c-programming.html" style="color:var(--accent-rust);font-weight:500;display:inline">More</a></p>
+        <span class="category">Computers</span>
+        <div class="video-wrapper" style="margin-top:1rem">
+          <iframe src="https://www.youtube-nocookie.com/embed/yD7qTEbIfG4" title="Learning C# Programming" allowfullscreen loading="lazy"></iframe>
+        </div>
+      </div>
+
+      <div class="article-card reveal" data-category="fun">
+        <div class="meta">March 2, 2018</div>
+        <h3>What To Know About Letterkenny</h3>
+        <p class="preview">The Crave TV show Letterkenny. Peter grew up 10 minutes from the show's real-world location. A love letter to small-town Ontario humor and culture. <a href="transcripts/letterkenny.html" style="color:var(--accent-rust);font-weight:500;display:inline">More</a></p>
+        <span class="category">Fun</span>
+        <div class="video-wrapper" style="margin-top:1rem">
+          <iframe src="https://www.youtube-nocookie.com/embed/iik3FzFP3pM" title="Letterkenny" allowfullscreen loading="lazy"></iframe>
+        </div>
+      </div>
+
+      <div class="article-card reveal" data-category="fun">
+        <div class="meta">March 2, 2018</div>
+        <h3>What To Know About Kettlebells</h3>
+        <p class="preview">Practical guidance on kettlebell use. Start with the basics, focus on form, build from there. A companion to the kettlebell swing and deadlift episodes. <a href="transcripts/kettlebells.html" style="color:var(--accent-rust);font-weight:500;display:inline">More</a></p>
+        <span class="category">Fun</span>
+        <div class="video-wrapper" style="margin-top:1rem">
+          <iframe src="https://www.youtube-nocookie.com/embed/y5mgeu_QSRA" title="Kettlebells" allowfullscreen loading="lazy"></iframe>
+        </div>
+      </div>
+
+      <div class="article-card reveal" data-category="fun">
+        <div class="meta">March 2, 2018</div>
+        <h3>What To Know About the Kettlebell Deadlift</h3>
+        <p class="preview">The kettlebell deadlift — the foundation movement before you swing. Proper hip hinge mechanics, grip, and progression for beginners. <a href="transcripts/kettlebell-deadlift.html" style="color:var(--accent-rust);font-weight:500;display:inline">More</a></p>
+        <span class="category">Fun</span>
+        <div class="video-wrapper" style="margin-top:1rem">
+          <iframe src="https://www.youtube-nocookie.com/embed/KEXfw2qXiEY" title="Kettlebell Deadlift" allowfullscreen loading="lazy"></iframe>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-inner">
+      <span class="footer-copy">&copy; 2026 Peter Whelan</span>
+      <ul class="footer-links">
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="the-rake.html">The Rake</a></li>
+        <li><a href="whattoknowshow.html">WTK Show</a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+<script src="main.js"></script>
+<script>
+  // Hero word-pop
+  const title = "Books, tech, fitness, and life — one episode at a time.";
+  const words = title.split(' ');
+  const h1 = document.getElementById('heroTitle');
+  words.forEach((word, i) => {
+    const span = document.createElement('span');
+    span.className = 'word';
+    span.textContent = word + ' ';
+    span.style.transitionDelay = (100 + Math.random() * 400) + 'ms';
+    h1.appendChild(span);
+  });
+  requestAnimationFrame(() => {
+    setTimeout(() => {
+      h1.querySelectorAll('.word').forEach(w => w.classList.add('visible'));
+    }, 100);
+  });
+
+  // Category filter
+  document.getElementById('filterTags').addEventListener('click', e => {
+    const tag = e.target.closest('.tag');
+    if (!tag) return;
+    const filter = tag.dataset.filter;
+
+    document.querySelectorAll('#filterTags .tag').forEach(t => t.classList.remove('active'));
+    tag.classList.add('active');
+
+    document.querySelectorAll('#articleGrid .article-card').forEach(card => {
+      if (filter === 'all' || card.dataset.category.includes(filter)) {
+        card.classList.remove('hidden');
+      } else {
+        card.classList.add('hidden');
+      }
+    });
+  });
+</script>
+</body>
+</html>

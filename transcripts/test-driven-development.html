@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>What to Know About Test Driven Development — Peter Whelan</title>
+  <meta name="description" content="Transcript of Peter Whelan&#x27;s What To Know Show episode — What to Know About Test Driven Development.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
+  <link rel="canonical" href="https://www.peterwhelan.com/transcripts/test-driven-development.html">
+  <meta property="og:title" content="What to Know About Test Driven Development — Peter Whelan">
+  <meta property="og:description" content="Transcript of Peter Whelan&#x27;s What To Know Show episode — What to Know About Test Driven Development.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://www.peterwhelan.com/transcripts/test-driven-development.html">
+
+<script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "What to Know About Test Driven Development",
+    "description": "Transcript of Peter Whelan&#x27;s What To Know Show episode — What to Know About Test Driven Development.",
+    "author": {
+      "@type": "Person",
+      "name": "Peter Whelan"
+    },
+    "publisher": {
+      "@type": "Person",
+      "name": "Peter Whelan"
+    },
+    "url": "https://www.peterwhelan.com/transcripts/test-driven-development.html",
+    "video": {
+      "@type": "VideoObject",
+      "name": "What to Know About Test Driven Development",
+      "description": "Transcript of Peter Whelan&#x27;s What To Know Show episode — What to Know About Test Driven Development.",
+      "thumbnailUrl": "https://img.youtube.com/vi/rNRKsV7NbZQ/maxresdefault.jpg",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/rNRKsV7NbZQ",
+      "uploadDate": "2018-01-01"
+    }
+  }
+</script>
+</head>
+<body>
+<a href="#main-content" class="skip-link">Skip to content</a>
+<nav class="nav"><div class="nav-inner"><a href="../index.html" class="nav-logo">Peter Whelan</a><button class="nav-hamburger" aria-label="Menu" aria-expanded="false" aria-controls="navLinks" onclick="this.classList.toggle('open');document.getElementById('navLinks').classList.toggle('open');this.setAttribute('aria-expanded',this.classList.contains('open'))"><span></span><span></span><span></span></button><ul class="nav-links" id="navLinks"><li><a href="../about.html">About</a></li><li><a href="../services.html">Security Services</a></li><li><a href="../the-rake.html">The Rake</a></li><li><a href="../whattoknowshow.html">What To Know Show</a></li><li><a href="mailto:Peter@PeterWhelan.com" class="nav-cta">Get in Touch</a></li></ul></div></nav>
+
+
+<main id="main-content">
+<section class="hero hero-short"><div class="container"><div class="hero-content">
+  <h4><a href="../whattoknowshow.html" style="text-decoration:none;color:var(--text-muted)">&larr; Back to What To Know Show</a></h4>
+  <h1 id="heroTitle"><noscript>What to Know About Test Driven Development</noscript></h1>
+  <p style="font-size:0.85rem;color:var(--text-muted);margin-top:0.5rem">September 19, 2019 &middot; by Peter Whelan &middot; Book Invitations</p>
+</div></div></section>
+
+<section class="section" style="padding-top:2rem"><div class="container"><div style="max-width:720px">
+  <div class="video-wrapper">
+    <iframe src="https://www.youtube-nocookie.com/embed/rNRKsV7NbZQ" title="What to Know About Test Driven Development" allowfullscreen loading="lazy"></iframe>
+  </div>
+</div></div></section>
+
+<section class="section"><div class="container">
+  <h4 class="reveal">Transcript</h4>
+  <div class="rake-story">
+    <p class="reveal">When your life depends on computer code, how reliable do you want that code to be?</p>
+    <p class="reveal">How is the computer code for an airplane, an MRI or a self driving car tested?</p>
+    <p class="reveal">If you make your living programming, HOLD I recommend you take a day or two to work through this book by Kent Beck, “Test Driven Development, by example”</p>
+    <p class="reveal">G’day! Welcome my friend to WTK, the “What to know” show.  I’m your host Peter, Whelan</p>
+    <p class="reveal">I’ve hired, trained and managed dozens of programmers.</p>
+    <p class="reveal">Not to be impolite, but if you’re delivering code to me, I expect you to have tested it.</p>
+    <p class="reveal">Test driven development is A way of developing clean code that works.</p>
+    <p class="reveal">Published in 2003, this book laid the foundation for writing your tests before writing the code to be tested.</p>
+    <p class="reveal">You may be thinking, why would I write the test before I write the code? I ask that you withhold judgement until you’ve worked through this book.  Give it a chance and then decide for yourself.</p>
+    <p class="reveal">I’ve researched TDD, tried it and studies have concluded that the effort is worth it.</p>
+    <p class="reveal">Overall, TDD can save you a lot of time debugging. It improves your approach to writing code.</p>
+    <p class="reveal">If you have tried TDD without reading this book, you may find that it’s not what you think it is.</p>
+    <p class="reveal">As you know, there’s a wide range of opinions on testing.</p>
+    <p class="reveal">I think that’s because there’s a wide range of uses for software.</p>
+    <p class="reveal">The use case matters.  Some code isn’t worth testing.</p>
+    <p class="reveal">Some code can kill you.  Think of self driving cars. They operate at over 100 teraflops, that’s 100 trillion operations a second and contain over 100 million lines of code.</p>
+    <p class="reveal">I expect that to be tested with a wide range of uses. Simulate a kid laying in the street, drunk drivers in the wrong lane, red light runners. I want billions of miles simulated based on every kind of real life condition.</p>
+    <p class="reveal">I have worked with people who insisted that it’s the customers job to test.</p>
+    <p class="reveal">They opposed in-house testing, choosing to fix only the bugs that the customer reported.</p>
+    <p class="reveal">The way they saw it, fixing bugs that the end user never noticed is a waste of time and money.</p>
+    <p class="reveal">When the product failed, it was aggravating, but no one was injured.  TDD is NOT welcome in that kind of environment.</p>
+    <p class="reveal">Of course, everyone was in favour of automating tests.  Once a human being has reported a problem, automated tests ensure that particular bug is never seen by a client again.</p>
+    <p class="reveal">Test Driven Development is A way of writing code that structures all the activities of development.</p>
+    <p class="reveal">You start with a requirement and you think “How am I going to test this feature?”</p>
+    <p class="reveal">You write the test first. As you know, if you leave testing until after the code is written, you may never get around to it.</p>
+    <p class="reveal">When you have automated unit tests, you can refactor with confidence. Unit tests are written by programmers, for programmers.</p>
+    <p class="reveal">Kent walks you through a program to handle two currencies of money, taking tiny steps. It’s straightforward and sometimes humorous.   You write the code along with him.   He explains his thought process and that’s important.</p>
+    <p class="reveal">It’s the mental state that Test Driven Development puts you in that you want to get out of this, focusing on one thing at a time.</p>
+    <p class="reveal">If you are programming in pairs, extreme programming, you can write the failing test and your partner can implement the code to get it to work.</p>
+    <p class="reveal">Seeing the test in code makes it clear what your partner is trying to do.</p>
+    <p class="reveal">Working through the examples, you will get the TDD cycle into your head.  You have to do the coding, the hands on work, to get the gist of it.</p>
+    <p class="reveal">Writing tests first influences how you think about the code.  There ARE a couple of places where I see programmers go wrong with Test Driven Development.</p>
+    <p class="reveal">First, what’s the unit that’s being tested? It’s a unit of behaviour for a requirement.</p>
+    <p class="reveal">Sometimes unit testing becomes class testing.  The unit under test isn’t necessarily a single class.</p>
+    <p class="reveal">You’re testing the behaviour of features, not the implementation.</p>
+    <p class="reveal">Behaviour Driven Development, BDD stresses that point and builds on the strengths of TDD.</p>
+    <p class="reveal">A single test can call multiple methods.  Your tests should be isolated from other tests, not other code.</p>
+    <p class="reveal">You want to be able to run tests quickly, otherwise you end up not running them at all.  Code for tomorrow, design for today.</p>
+    <p class="reveal">Work through this book, test it out for yourself.</p>
+    <p class="reveal">Discuss test driven development online or with a coworker.</p>
+    <p class="reveal">The more you share, the better you’ll understand it.</p>
+  </div>
+</div></section>
+
+</main>
+
+<footer class="footer"><div class="container"><div class="footer-inner"><span class="footer-copy">&copy; 2026 Peter Whelan</span><ul class="footer-links"><li><a href="../about.html">About</a></li><li><a href="../services.html">Services</a></li><li><a href="../the-rake.html">The Rake</a></li><li><a href="../whattoknowshow.html">WTK Show</a></li></ul></div></div></footer>
+<script src="../main.js"></script>
+<script>
+const title="What to Know About Test Driven Development";const words=title.split(' ');const h1=document.getElementById('heroTitle');words.forEach((word,i)=>{const span=document.createElement('span');span.className='word';span.textContent=word+' ';span.style.transitionDelay=(100+Math.random()*400)+'ms';h1.appendChild(span)});requestAnimationFrame(()=>{setTimeout(()=>{h1.querySelectorAll('.word').forEach(w=>w.classList.add('visible'))},100)});
+</script>
+</body></html>
